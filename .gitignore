@@ -4,3 +4,6 @@
 *.key
 secrets/
 *.token
+__pycache__/
+*.pyc
+*.tmp

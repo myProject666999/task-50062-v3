@@ -1,0 +1,51 @@
+# 测试运行记录（最终，2026-12-09 04:50:48）
+# Python 3.14.4, 内核 7.0.0-38-generic, CPU 核数 8, 纯标准库
+
+=== python3 -I tests/smoke_test.py ===
+smoke OK
+[exit=0]
+
+=== python3 -I tests/test_differential.py ===
+differential OK: 139 cases, all splits match one-shot parse
+[exit=0]
+
+=== python3 -I tests/test_fuzz.py ===
+fuzz differential OK: 3000 random streams, all chunkings match
+[exit=0]
+
+=== python3 -I tests/test_streaming.py ===
+test_text_emitted_immediately OK
+test_value_streamed_before_invoke_end OK
+test_absolute_positions_continuous OK
+test_oversized_pending_recovers OK
+test_truncation_reports_positions OK
+all streaming tests OK
+[exit=0]
+
+=== python3 -I tests/test_convert_syntax.py ===
+test_successful_conversions OK
+test_failed_conversions_keep_invoke OK
+test_attribute_quote_order_ws_dup OK
+test_unrecognized_tags_are_text OK
+test_close_tag_strictness OK
+test_self_closing_parameter OK
+test_value_first_close_wins OK
+test_gt_inside_quoted_attribute OK
+all conversion/syntax tests OK
+[exit=0]
+
+=== python3 -I tests/test_async.py ===
+test_async_callback OK
+test_streaming_queue OK
+test_session_isolation OK: 2000 sessions, no cross-talk
+all async/concurrency tests OK
+[exit=0]
+
+=== python3 -I tests/test_e2e.py ===
+test_spool_roundtrip OK
+test_collector_large_value_spills OK
+test_complete_callback_and_failure_isolation OK
+test_parse_convenience OK
+all end-to-end tests OK
+[exit=0]
+
